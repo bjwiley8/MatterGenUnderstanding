@@ -399,3 +399,5 @@ FodyWeavers.xsd
 
 # Virtual environment
 .venv/
+# Python build metadata
+mattergen.egg-info/

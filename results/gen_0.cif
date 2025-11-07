@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       TmCaAgIn
+_chemical_formula_sum              "Tm1 Ca1 Ag1 In1"
+_cell_length_a       5.24398332835997
+_cell_length_b       5.242816608492062
+_cell_length_c       5.247912406921387
+_cell_angle_alpha    60.03010371344978
+_cell_angle_beta     59.94577926635067
+_cell_angle_gamma    59.97125943351
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tm  Tm1       1.0  0.34035688638687134  0.09744775295257568  0.28941375017166143  1.0000
+  Ca  Ca1       1.0  0.8404121994972228  0.597658097743988  0.7898272275924683  1.0000
+  Ag  Ag1       1.0  0.09081441164016724  0.8462570905685425  0.04062807559967049  1.0000
+  In  In1       1.0  0.5906125903129578  0.3476031720638275  0.5393357872962952  1.0000
